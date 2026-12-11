@@ -2,8 +2,8 @@
 
 My personal portfolio website. A simple index page linking to my case studies, projects, and resume.
 
-**Live Site:** https://bigmayor001.github.io/My-Portfolio/ 
-*(If you deploy to Vercel, replace with your Vercel link)*
+**Live Site:**https://myportfolio-opal-delta-66.vercel.app 
+
 
 ## What’s Inside
 
