@@ -3,12 +3,13 @@
 My personal portfolio website. A simple index page linking to my case studies, projects, and resume.
 
 **Live Site:**https://myportfolio-opal-delta-66.vercel.app 
+**Live API:** https://project-notes-api.onrender.com
 
 
 ## What’s Inside
 
 - **About Me** — Who I am, what I do
-- **My Skills** — HTML, CSS, JavaScript, Node.js, Express, MongoDB
+- **My Skills** — JavaScript, Node.js, Express, MongoDB
 - **Featured Projects** — With GitHub + Case Study links
 - **Resume / CV** — Downloadable PDF
 - **Contact** — Let’s work together
@@ -33,10 +34,10 @@ A REST API for creating and managing notes — with JWT auth, pin, favourite, ar
 Blog API built with Node.js + Express + MongoDB.
 
 ### 3. Employee-Onboarding-API
-API for employee onboarding flow.
+API for employee onboarding flow(in progress).
 
 ## Tech Stack
-- HTML, CSS, JavaScript
+- JavaScript
 - Node.js, Express.js
 - MongoDB + Mongoose
 - Git & GitHub
