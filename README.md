@@ -4,6 +4,8 @@ My personal portfolio website. A simple index page linking to my case studies, p
 
 **Live Site:**https://myportfolio-opal-delta-66.vercel.app 
 **Live API:** https://project-notes-api.onrender.com
+**Hashnode link** https://mayowa-blog.hashnode.dev/how-i-fixed-the-isfavourite-bug-and-built-pagination-for-a-notes-api
+
 
 
 ## What’s Inside
